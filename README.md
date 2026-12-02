@@ -34,17 +34,13 @@ const Ivan: Record<FieldType, string> = {
 
 - job hunting
 - questeria - an app for task/goals management using quest-like interface, featuring quests boards, XP, sketching using PencilKit and offline-first database with server sync. I'm also building my own ML model for sketch classification. Stack: React Native, Nitro Modules, Realm, python's fastAPI, PostgreSQL, tsyringe and MobX.
-- react-native-pixelkit — a pixel-style React Native UI library, built for Questeria and reusable across my other apps.
-- slice-driven-development-workflow — a lightweight workflow for building features with an AI coding agent: one spec per feature, split into short slices that the agent implements one at a time and a human reviews as code.
-- face_control — a simple utility to help me stay productive while also helping me to keep correct posture. Using python, MediaPipe, QT6
-- DSA leetcode practice for personal growth
-- studying ML/AI engineering
-- making my Arch Linux dotfiles
-- gym
 
 <div><i>planned<i/></div>
   
 - engineering my own 3d printed Raspberry Pi handheld game console
+- DSA leetcode mastery for personal growth
+- Make my Arch Linux dotfiles
+- ML/AI engineering study
 
 </td>
 <td width="340" align="center" valign="middle">
@@ -64,8 +60,8 @@ const Ivan: Record<FieldType, string> = {
 
 - **Gaming:** my favorite games are *Hollow Knight*, *Stardew Valley*, and *Monster Hunter*
 - **Photography:** I love taking photos of nature and people. I also share my photos online (check my unsplash if you wish to see them)
-- **Anime:** my favorites are *One Piece* and *Vinland Saga*
-- **Writing:** I write quite often, but I keep it to myself (maybe one day I'll share it with others)
+- **Anime:** my favorites are *One Piece*, *Frieren* and *Vinland Saga*
+- **Writing:** I write and journal quite often, but I keep it to myself (maybe one day I'll share it with others)
 - **Coffee:** I make my own coffee, and I can't live without it
 - **Nature:** I enjoy my morning walks and runs in nature
 - **Books:** my favorites are *The Book Thief* and *The Lord of the Rings*
