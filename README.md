@@ -1,4 +1,4 @@
-<h2 align="center">A little corner of the internet where I track my projects and growth</h2>
+<h3 align="center">Here I track my projects and hobbies</h3>
 
 <p align="center">
   <em>React Native Engineer · 5 years of shipping mobile apps · Moscow · Open to hybrid, remote & relocation</em>
