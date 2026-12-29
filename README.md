@@ -34,6 +34,7 @@ const Ivan: Record<FieldType, string> = {
 
 - job hunting
 - questeria - an app for task/goals management using quest-like interface, featuring quests boards, XP, sketching using PencilKit and offline-first database with server sync. I'm also building my own ML model for sketch classification. Stack: React Native, Nitro Modules, Realm, python's fastAPI, PostgreSQL, tsyringe and MobX.
+- caffeinated and sbx tools utilities
 
 <div><i>planned<i/></div>
   
